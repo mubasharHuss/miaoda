@@ -1,0 +1,99 @@
+/* stylelint-disable */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    --background: 0 0% 100%;
+    --foreground: 150 100% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 150 100% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 100% 8%;
+    --primary: 150 100% 13%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 30% 95%;
+    --secondary-foreground: 150 100% 13%;
+    --muted: 150 20% 96%;
+    --muted-foreground: 150 10% 45%;
+    --accent: 150 50% 92%;
+    --accent-foreground: 150 100% 13%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 150 20% 88%;
+    --input: 150 20% 88%;
+    --ring: 150 100% 13%;
+    --chart-1: 150 70% 50%;
+    --chart-2: 200 70% 50%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+
+  .dark {
+    --background: 150 30% 8%;
+    --foreground: 0 0% 98%;
+    --card: 150 25% 12%;
+    --card-foreground: 0 0% 98%;
+    --popover: 150 25% 12%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 150 60% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 20% 18%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 150 20% 18%;
+    --muted-foreground: 150 10% 65%;
+    --accent: 150 30% 22%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 150 20% 22%;
+    --input: 150 20% 22%;
+    --ring: 150 60% 45%;
+    --chart-1: 150 70% 50%;
+    --chart-2: 200 70% 50%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .font-urdu {
+    font-family: 'Noto Nastaliq Urdu', serif;
+  }
+
+  .rtl {
+    direction: rtl;
+  }
+
+  .ltr {
+    direction: ltr;
+  }
+}
+
+.tiptap {
+  outline: none;
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  color: hsl(var(--muted-foreground));
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
